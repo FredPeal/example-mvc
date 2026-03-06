@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS periodico CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE periodico;
+
+CREATE TABLE IF NOT EXISTS noticias (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(180) NOT NULL,
+    contenido TEXT NOT NULL,
+    autor VARCHAR(120) NOT NULL,
+    estado ENUM('borrador', 'publicado') NOT NULL DEFAULT 'borrador',
+    publicado_en DATETIME NULL,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
