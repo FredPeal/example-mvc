@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "accent-red": "#ce1126",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"],
+                        "sans": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <title>Home - Diario Quisqueya</title>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-sans text-slate-900 dark:text-slate-100 transition-colors duration-200">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <header
+            class="w-full bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-50">
+            <div class="max-w-7xl mx-auto">
+                <div
+                    class="flex items-center justify-between px-6 py-2 border-b border-slate-100 dark:border-slate-800 text-xs font-medium text-slate-500 uppercase tracking-wider">
+                    <div class="flex items-center gap-4">
+                        <span>Santo Domingo, RD</span>
+                        <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
+                        <span>Martes 24 de Octubre, 2023</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="flex items-center gap-1">
+                            <span class="material-symbols-outlined text-sm text-amber-500">sunny</span>
+                            <span>28°C Parcialmente Nublado</span>
+                        </div>
+                        <div class="flex items-center gap-3 border-l border-slate-200 dark:border-slate-700 pl-4">
+                            <a class="hover:text-primary transition-colors" href="#">Iniciar Sesión</a>
+                            <button
+                                class="bg-primary text-white px-3 py-1 rounded font-bold hover:bg-primary/90">Suscríbete</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col lg:flex-row items-center justify-between px-6 py-6 gap-6">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="flex items-center justify-center bg-primary rounded-xl p-2 shadow-lg shadow-primary/20">
+                            <span class="material-symbols-outlined text-white text-3xl">newspaper</span>
+                        </div>
+                        <h1 class="font-display text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                            Diario <span class="text-primary">Quisqueya</span>
+                        </h1>
+                    </div>
+                    <nav class="flex flex-wrap justify-center gap-6">
+                        <a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors border-b-2 border-primary pb-1"
+                            href="#">Nacionales</a>
+                        <a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors pb-1"
+                            href="#">Política</a>
+                        <a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors pb-1"
+                            href="#">Economía</a>
+                        <a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors pb-1"
+                            href="#">Deportes</a>
+                        <a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors pb-1"
+                            href="#">Entretenimiento</a>
+                        <a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors pb-1"
+                            href="#">Opinión</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <div class="relative group">
+                            <input
+                                class="bg-slate-100 dark:bg-slate-800 border-none rounded-full pl-10 pr-4 py-2 text-sm focus:ring-2 focus:ring-primary w-48 transition-all group-focus-within:w-64"
+                                placeholder="Buscar noticias..." type="text" />
+                            <span
+                                class="material-symbols-outlined absolute left-3 top-2 text-slate-400 text-xl">search</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="max-w-7xl mx-auto w-full px-6 py-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <div class="lg:col-span-8 space-y-8">
+                    <section
+                        class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-800">
+                        <div class="aspect-[16/9] w-full overflow-hidden">
+                            <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                data-alt="Modern blue train in Santo Domingo metro station"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCL9GDO52Esf4auMUCJI8DwecHItXQH-cVrZfjAFTKZhTmDVsIcfvI-6zQDtuu8PQLzspnyFMAK75h-XgPpzXC191kbbgOVhmVI__DUvLCZDwfqQ43UWQnCRI8GnTKxs-v-KtN1c6MbDIEt6w_gTpI_Yb96zZxZp31PHX2K3siMjDtFIIikyYOts3BwnKiqE2JW3Zcc0ZOwHSHAYn3GdYMZEvg9529Cdl9-yW0oHsfG3VgnIZJLJSju_bSJn2mNnnV9J5FLR9Fnw4" />
+                        </div>
+                        <div class="p-8">
+                            <div class="flex items-center gap-3 mb-4">
+                                <span
+                                    class="bg-accent-red text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">Extra</span>
+                                <span
+                                    class="text-xs font-semibold text-primary uppercase tracking-widest">Nacionales</span>
+                                <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
+                                <span class="text-xs text-slate-500 uppercase">Hace 2 horas</span>
+                            </div>
+                            <h2
+                                class="font-display text-4xl font-bold leading-tight mb-4 group-hover:text-primary transition-colors">
+                                Inauguran nueva línea del Metro de Santo Domingo: Conectará sectores estratégicos de la
+                                capital
+                            </h2>
+                            <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                                El Presidente de la República encabezó el acto oficial que promete transformar la
+                                movilidad urbana en el Gran Santo Domingo, beneficiando a más de 500,000 usuarios
+                                diarios.
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary text-sm">person</span>
+                                    </div>
+                                    <span class="text-sm font-medium text-slate-700 dark:text-slate-300">Por Juan
+                                        Pérez</span>
+                                </div>
+                                <button
+                                    class="flex items-center gap-2 text-primary font-bold hover:translate-x-1 transition-transform">
+                                    Leer historia completa <span class="material-symbols-outlined">arrow_forward</span>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div
+                            class="flex flex-col gap-4 p-4 bg-white dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800">
+                            <img class="w-full aspect-[4/3] object-cover rounded-lg"
+                                data-alt="Close up of Dominican currency bills"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOLThWHA8mkazzH-yFu921TDaJ2c4MUXbzAVQ3nlYE9fjrfi54RVUMlvsE0w8KuuieneRlytSqe9w1e9peNzZprrhP1TDnk-dc4OpsVjhpqVL9WLI82yPlLbuud5CPFx29E7fwgRN_OGhPoI8JyWq4cZiH4mNTxIccQsfZdXggFEvB32PhTVkpXHkybK68VeK1fIaD4aCM7JL1y2ZAJrbpKSg2p3fi94iNb6X5FmYkOif2VsyaNH6Br1BtgeSSAEjvaZtOKQOpqTU" />
+                            <div>
+                                <span
+                                    class="text-[10px] font-bold text-primary uppercase tracking-widest">Economía</span>
+                                <h3 class="font-display text-xl font-bold mt-1 leading-snug">Reforma fiscal: Los puntos
+                                    clave que afectarán a la clase media</h3>
+                            </div>
+                        </div>
+                        <div
+                            class="flex flex-col gap-4 p-4 bg-white dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800">
+                            <img class="w-full aspect-[4/3] object-cover rounded-lg"
+                                data-alt="Baseball player batting in a stadium"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlX1c-P3YF7qoAH3ZlSG-4FCLuw6s2Z5lRihFQRFswORO1lH3jmtQsrWNI-09RLjpNvYdDkks2uF4DNaXnoXY6yE7Zfi9cPyQz9CuBLOTdsmrDQtt7-KFxn0RGAFGYRwD6j62h9cBf8KcyPut1C4dSLabzk_4flqKQT3nVMPufKWogAAEwljJsNRxUUTsihHAs1MinLgSXYTyLd2lvZlDdkLcJpa0NCUw5T8ys31a39uYPjQs3AaAmdS1BYT2qCY8MJcSChtTkgLE" />
+                            <div>
+                                <span
+                                    class="text-[10px] font-bold text-primary uppercase tracking-widest">Deportes</span>
+                                <h3 class="font-display text-xl font-bold mt-1 leading-snug">LIDOM: Águilas y Licey se
+                                    preparan para el primer clásico de la temporada</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <aside class="lg:col-span-4 space-y-8">
+                    <section
+                        class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-100 dark:border-slate-800">
+                        <div class="flex items-center gap-2 mb-6">
+                            <span class="material-symbols-outlined text-accent-red">military_tech</span>
+                            <h2 class="text-lg font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+                                Loterías Dominicanas</h2>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="text-xs font-bold text-slate-500 uppercase">Gana Más</span>
+                                    <span
+                                        class="text-[10px] bg-emerald-500/10 text-emerald-600 px-2 py-0.5 rounded">Hoy</span>
+                                </div>
+                                <div class="flex gap-2">
+                                    <span
+                                        class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded-full font-bold shadow-sm">24</span>
+                                    <span
+                                        class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded-full font-bold shadow-sm">11</span>
+                                    <span
+                                        class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded-full font-bold shadow-sm">05</span>
+                                </div>
+                            </div>
+                            <div class="p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="text-xs font-bold text-slate-500 uppercase">Leidsa</span>
+                                    <span class="text-[10px] text-slate-400">Ayer</span>
+                                </div>
+                                <div class="flex gap-2">
+                                    <span
+                                        class="w-8 h-8 flex items-center justify-center bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-full font-bold">12</span>
+                                    <span
+                                        class="w-8 h-8 flex items-center justify-center bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-full font-bold">56</span>
+                                    <span
+                                        class="w-8 h-8 flex items-center justify-center bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-full font-bold">33</span>
+                                    <span
+                                        class="w-8 h-8 flex items-center justify-center bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-full font-bold">09</span>
+                                </div>
+                            </div>
+                            <a class="block text-center text-xs font-bold text-primary hover:underline" href="#">Ver
+                                todos los resultados</a>
+                        </div>
+                    </section>
+                    <section class="bg-slate-900 text-white rounded-xl p-6 shadow-xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-4 opacity-10">
+                            <span class="material-symbols-outlined text-8xl">trending_up</span>
+                        </div>
+                        <h2 class="text-lg font-bold uppercase tracking-wider mb-6 border-b border-white/10 pb-2">Lo más
+                            leído</h2>
+                        <div class="space-y-6 relative z-10">
+                            <div class="flex gap-4 group cursor-pointer">
+                                <span
+                                    class="text-4xl font-display font-black text-white/20 group-hover:text-primary transition-colors">01</span>
+                                <div>
+                                    <h4 class="font-bold leading-tight group-hover:text-primary transition-colors">
+                                        Nuevas regulaciones para el turismo en Punta Cana</h4>
+                                    <p class="text-[10px] text-slate-400 mt-1 uppercase tracking-widest">Hace 45 min</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 group cursor-pointer">
+                                <span
+                                    class="text-4xl font-display font-black text-white/20 group-hover:text-primary transition-colors">02</span>
+                                <div>
+                                    <h4 class="font-bold leading-tight group-hover:text-primary transition-colors">
+                                        Clima: Alerta de lluvias fuertes para el Cibao</h4>
+                                    <p class="text-[10px] text-slate-400 mt-1 uppercase tracking-widest">Hace 1 hora</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 group cursor-pointer">
+                                <span
+                                    class="text-4xl font-display font-black text-white/20 group-hover:text-primary transition-colors">03</span>
+                                <div>
+                                    <h4 class="font-bold leading-tight group-hover:text-primary transition-colors">
+                                        Precios de combustibles se mantendrán congelados</h4>
+                                    <p class="text-[10px] text-slate-400 mt-1 uppercase tracking-widest">Hace 3 horas
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="bg-primary/5 border border-primary/10 rounded-xl p-6">
+                        <h2 class="text-sm font-bold uppercase tracking-widest text-primary mb-4">Newsletter Quisqueya
+                        </h2>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Recibe las noticias más importantes
+                            cada mañana en tu correo.</p>
+                        <form class="space-y-3">
+                            <input
+                                class="w-full px-4 py-2 rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-primary"
+                                placeholder="Tu correo electrónico" type="email" />
+                            <button
+                                class="w-full bg-primary text-white py-2 rounded font-bold text-sm hover:bg-primary/90 transition-colors">Suscribirme
+                                Ahora</button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+            <section class="mt-16 border-t border-slate-200 dark:border-slate-800 pt-10">
+                <div class="flex items-center justify-between mb-8">
+                    <h2 class="font-display text-3xl font-bold">Cultura &amp; Estilo</h2>
+                    <a class="text-primary font-bold flex items-center gap-1" href="#">Explorar Cultura <span
+                            class="material-symbols-outlined">chevron_right</span></a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <div class="group cursor-pointer">
+                        <div class="relative overflow-hidden rounded-lg mb-3">
+                            <img class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Colorful colonial architecture in Santo Domingo"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnCi6X9yyRNLliZOws-xZLOnVbACG0GJ8mbwDzP0B7Q5zU3HmgU_A7t24NBFz6dJ53LKIPMlBZnYgjyo7K2LJO9QjmiwPZpUojl0MO-svOxd5_d9wxzYh2e97-PBIJNlw3Vc19EjRMcL5RGNw37_d9MC-7-awTtT4gp1a_5iRUuDzDEpAyNOGSRPxxD6H_HkUDpBFrNPoOrJqv6OuZT87dx2eu8rris6OqZh7ab8GUheZraamGH3FaOmi9Hb-UG8kgK9xS_zBKK8E" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                                <span class="text-white text-xs font-bold uppercase tracking-widest">Turismo</span>
+                            </div>
+                        </div>
+                        <h4 class="font-bold leading-snug group-hover:text-primary">Descubriendo los tesoros ocultos de
+                            la Ciudad Colonial</h4>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div class="relative overflow-hidden rounded-lg mb-3">
+                            <img class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Typical Dominican dish with rice and meat"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB70R5D1Ru6X1CbD4f13j1zBRHVgC54D-FZGuealaMJA8o-BL_xmOkwwxEWjfDLcl11dUARx-JzfGemUFMCMmLqFCzjiF8hMbYN8ff39dEKCihLZ8FNbicV5Cj5tV2nEMDDYFv8Xj2vkQeZjOOOW5TC6WUU0vMsRAuWoEP3SYDXvZH-Ost9T2L-Y81WDB-1TCDmkoe1CUZRf1nsbr6joZrnqdR1IYuGG0YVAxpVjulmPlXpvcVDQj9Y-RdodN8q7E4xV-o0xcFB258" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                                <span class="text-white text-xs font-bold uppercase tracking-widest">Gastronomía</span>
+                            </div>
+                        </div>
+                        <h4 class="font-bold leading-snug group-hover:text-primary">La evolución de la Bandera
+                            Dominicana en la alta cocina</h4>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div class="relative overflow-hidden rounded-lg mb-3">
+                            <img class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Dominican musicians playing merengue"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgnaDJ07JP_u76v3dQfID94urbEqqF635Ir-clVQIAdxw7NKsxT1pg8Lcl5CzlNjd-isaO1is2kE8fIqLDchWwf6I6DroKZ3WJXsQDSAfVCGngBAi_FfV8C7XbBocnoMmRgZiw5tS07Jac5OvbTh5FPJHToXlIa-K_g7xIPDGoQbSaWGU__CMDXt6wMoqwkgNXzk-ATxjakOShPbIBgyn_02mB3eYFJOeHU55PnahEZ2qAd1D_h0UaAzR6Bo5rjs6FzJekDiL7d6E" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                                <span class="text-white text-xs font-bold uppercase tracking-widest">Música</span>
+                            </div>
+                        </div>
+                        <h4 class="font-bold leading-snug group-hover:text-primary">El merengue y la bachata conquistan
+                            nuevas audiencias globales</h4>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div class="relative overflow-hidden rounded-lg mb-3">
+                            <img class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Caribbean beach landscape at sunset"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMRcAzBBfrHVCCSWL2zxE0vUuLsm-wIIB19aYPtt4WCehVipkvOpFAk-C5wVP9hLsWa-Ng7tAaVoGF56sfEjrEoRj3YQnJAm15qqjmhpXhbuhprASZ46h4P_e9jpgHqRvLlOS_s3IWadjaR8CoqpsZ5JxGZVZUCaA8kY5id469D_i9qib2hzyL6v1UuTmY1j27IApvKFegvoKUoEc_J1-cVMHVVvfJ4ObJdCVndpRx6Bcxo67LGUlCe2uzQYm2KBchrJyyzAugvKQ" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                                <span class="text-white text-xs font-bold uppercase tracking-widest">Viajes</span>
+                            </div>
+                        </div>
+                        <h4 class="font-bold leading-snug group-hover:text-primary">Bahía de las Águilas: Un santuario
+                            de paz en el Sur</h4>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="bg-slate-900 text-white mt-20 pt-16 pb-8">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-4xl">newspaper</span>
+                            <h2 class="font-display text-2xl font-bold">Diario <span
+                                    class="text-primary">Quisqueya</span></h2>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Líder en información veraz, comprometidos con el desarrollo y la cultura de la República
+                            Dominicana desde hace más de 50 años.
+                        </p>
+                        <div class="flex gap-4">
+                            <a class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-sm">social_leaderboard</span>
+                            </a>
+                            <a class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-sm">share</span>
+                            </a>
+                            <a class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-sm">alternate_email</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-6 text-sm uppercase tracking-widest">Secciones</h4>
+                        <ul class="space-y-4 text-slate-400 text-sm">
+                            <li><a class="hover:text-white transition-colors" href="#">Nacionales</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">Economía</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">Política</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">Deportes</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-6 text-sm uppercase tracking-widest">Servicios</h4>
+                        <ul class="space-y-4 text-slate-400 text-sm">
+                            <li><a class="hover:text-white transition-colors" href="#">Loterías</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">Anuncios Clasificados</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">E-Paper</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">Newsletter</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-6 text-sm uppercase tracking-widest">Legal</h4>
+                        <ul class="space-y-4 text-slate-400 text-sm">
+                            <li><a class="hover:text-white transition-colors" href="#">Sobre Nosotros</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">Términos de Uso</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">Privacidad</a></li>
+                            <li><a class="hover:text-white transition-colors" href="#">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                    <p>© 2023 Diario Quisqueya. Todos los derechos reservados.</p>
+                    <div class="flex gap-6">
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-primary"></span>
+                            <span>Santo Domingo, RD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

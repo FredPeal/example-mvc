@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Impacto del Turismo en la Economía Dominicana - Diario Quisqueya</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Newsreader', serif;
+        }
+
+        .material-symbols-outlined {
+            font-size: 24px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <!-- Top Navigation Bar -->
+        <header
+            class="sticky top-0 z-50 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 lg:px-10 py-3 flex items-center justify-between">
+                <div class="flex items-center gap-8">
+                    <div class="flex items-center gap-3">
+                        <div class="text-primary">
+                            <span class="material-symbols-outlined text-4xl">newspaper</span>
+                        </div>
+                        <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Diario Quisqueya
+                        </h2>
+                    </div>
+                    <nav class="hidden lg:flex items-center gap-6">
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Noticias</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Cultura</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Deportes</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Opinión</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Revista</a>
+                    </nav>
+                </div>
+                <div class="flex items-center gap-4 lg:gap-6">
+                    <div class="hidden md:flex items-center bg-slate-100 dark:bg-slate-800 rounded-lg px-3 py-1.5">
+                        <span class="material-symbols-outlined text-slate-500">search</span>
+                        <input class="bg-transparent border-none focus:ring-0 text-sm w-40 lg:w-64"
+                            placeholder="Buscar noticias..." type="text" />
+                    </div>
+                    <button
+                        class="bg-primary text-white px-5 py-2 rounded-lg text-sm font-bold hover:bg-primary/90 transition-all shadow-sm">
+                        Suscribirse
+                    </button>
+                    <div class="size-10 rounded-full overflow-hidden border border-slate-200 dark:border-slate-700">
+                        <img alt="Profile" class="w-full h-full object-cover" data-alt="User profile avatar portrait"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU-PWYgoX_EDzn4p5GzE-LcC8rIuxX7hK_lNFoM0iEkvtxIWucRs1B2R6ONk2cUdGV1U8ch_jz1M7Ix4Hx2aHtL4q1dFLZyH9T46x6wxo4ysdG1zieJo-SEZZky_wELBNIg0sjmfXT4y0As3hl465RSdhGxF0sUADfc-qCRLj7zp2unekfPVUCmZX7pe_1f7UMiVEyiZHl99JS97XjlK4EXwbp_Cfw7PLKs65PODk2zcVq10I_2lshqghpG3wgEIeB_4X1NL2S4P4" />
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Main Content Wrapper -->
+        <main class="max-w-7xl mx-auto px-4 lg:px-10 py-8">
+            <!-- Breadcrumbs -->
+            <div class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400 mb-6">
+                <a class="hover:text-primary" href="#">Inicio</a>
+                <span class="material-symbols-outlined text-xs">chevron_right</span>
+                <a class="hover:text-primary" href="#">Noticias</a>
+                <span class="material-symbols-outlined text-xs">chevron_right</span>
+                <span class="text-slate-900 dark:text-slate-100 font-medium">Economía</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Article Column -->
+                <article class="lg:col-span-8">
+                    <h1
+                        class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-8 text-slate-900 dark:text-slate-100">
+                        Impacto del Turismo en la Economía Dominicana: Un Crecimiento Sin Precedentes
+                    </h1>
+                    <!-- Author & Sharing Info -->
+                    <div
+                        class="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pb-8 border-b border-slate-200 dark:border-slate-800 mb-8">
+                        <div class="flex items-center gap-4">
+                            <div class="size-14 rounded-full overflow-hidden">
+                                <img alt="Maria Santos" class="w-full h-full object-cover"
+                                    data-alt="Portrait of journalist Maria Santos"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVqu0eaZzBQZDMr7_XLq9RkmYdXRYI_8ZD7qxZSCzuXKyrV_2kXG7Zia1sQ-5dm2LSBE7zVW7s4YulJBxSIMZTtVYBOyz_mfvBZcW13BEki2ItG3JePzCIgAYJnTx7WlNdkBEJOEGzzAJ5E8J7nV-DGcFW6t3hbIAw_ETQJjbno1eISGMI3NavjjLwtEPWmS6KZtFqsnS0WHnf9a-OAOH_wWOzmpCNVd435aN0PtsQC46VMZoyL-NfD7LiNFO7WptMQ3Ya6mQoOVY" />
+                            </div>
+                            <div>
+                                <p class="text-lg font-bold text-slate-900 dark:text-slate-100">Maria Santos</p>
+                                <p class="text-sm text-slate-500 dark:text-slate-400">Editora de Economía • 24 de Mayo,
+                                    2024</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button
+                                class="p-2 rounded-full border border-slate-200 dark:border-slate-700 hover:bg-primary/10 hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">share</span>
+                            </button>
+                            <button
+                                class="p-2 rounded-full border border-slate-200 dark:border-slate-700 hover:bg-primary/10 hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">bookmark</span>
+                            </button>
+                            <button
+                                class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-sm font-semibold hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                                <span class="material-symbols-outlined text-sm">comment</span>
+                                42
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Featured Image -->
+                    <figure class="mb-10 rounded-xl overflow-hidden shadow-lg">
+                        <img alt="Punta Cana Beach" class="w-full aspect-video object-cover"
+                            data-alt="Aerial view of a beautiful tropical beach in Punta Cana"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsOkVd72Ru7Swjhlf602W3KCoJRzCzDoKuW5ylfMsFejSoqHo8aBnUT0dEefoMnYGJR08WbcSSEpijA338n3fjqR2uTkgo7OFDXbse3XPvl3YTNegKI5b6HByv7fqJa9k9HdjE4L5yMOuVDg8Qc_SUZwy2ADHiXcTj1VngBIK3Z_kd3J-RTmBcpzNgVI8FE7Z3dsAIfIfunjI0oKLb1JikXp_HAH278PblFxMb-FOMXeENLK8pqFtPwFiUpPAYBqojLQv2F46bMME" />
+                        <figcaption
+                            class="p-3 text-sm text-slate-500 italic bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+                            Playas de Punta Cana continúan siendo el principal motor del flujo turístico este 2024.
+                            Foto: Diario Quisqueya Archive.
+                        </figcaption>
+                    </figure>
+                    <!-- Article Body -->
+                    <div
+                        class="prose prose-lg dark:prose-invert max-w-none text-slate-800 dark:text-slate-200 leading-relaxed space-y-6">
+                        <p class="text-xl font-medium text-slate-900 dark:text-slate-100 leading-normal">
+                            La República Dominicana ha consolidado su posición como líder turístico en el Caribe,
+                            alcanzando cifras récord que están redefiniendo el panorama económico del país para este año
+                            fiscal.
+                        </p>
+                        <p>
+                            Santo Domingo — Según el informe más reciente del Banco Central y el Ministerio de Turismo,
+                            el sector ha experimentado un crecimiento del 12% en comparación con el mismo periodo del
+                            año anterior. Este impulso no solo se traduce en mayor ocupación hotelera, sino en un
+                            impacto directo en la generación de divisas y empleos locales.
+                        </p>
+                        <div class="bg-primary/5 border-l-4 border-primary p-6 my-8 rounded-r-lg">
+                            <p class="text-lg italic font-medium text-slate-900 dark:text-slate-100">
+                                "Estamos viendo una diversificación real. Ya no solo atraemos por el modelo de 'Todo
+                                Incluido', sino que el turismo ecológico y cultural está ganando un terreno
+                                impresionante."
+                            </p>
+                            <p class="text-sm font-bold mt-2">— David Collado, Ministro de Turismo</p>
+                        </div>
+                        <p>
+                            La inversión extranjera directa en infraestructura turística ha superado los 3,500 millones
+                            de dólares en los últimos doce meses. Nuevos polos como Miches y el desarrollo continuo de
+                            Pedernales prometen descentralizar la riqueza que anteriormente se concentraba
+                            principalmente en la región Este.
+                        </p>
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-slate-100 pt-4">Desafíos y Sostenibilidad
+                        </h3>
+                        <p>
+                            Sin embargo, este crecimiento acelerado trae consigo retos significativos. La gestión de
+                            residuos sólidos, el suministro de agua potable en zonas costeras y la preservación de los
+                            arrecifes de coral son ahora prioridades en la agenda nacional. Expertos sugieren que para
+                            mantener este ritmo, la República Dominicana debe apostar por un modelo de turismo
+                            sostenible que involucre más activamente a las comunidades locales.
+                        </p>
+                    </div>
+                    <!-- Tags -->
+                    <div class="flex flex-wrap gap-2 mt-12 pb-12 border-b border-slate-200 dark:border-slate-800">
+                        <span
+                            class="bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Economía</span>
+                        <span
+                            class="bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Turismo</span>
+                        <span
+                            class="bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Desarrollo</span>
+                        <span
+                            class="bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Punta
+                            Cana</span>
+                    </div>
+                    <!-- Comments Section -->
+                    <section class="mt-12">
+                        <div class="flex items-center justify-between mb-8">
+                            <h2 class="text-2xl font-bold">Comentarios (42)</h2>
+                            <div class="flex items-center gap-2 text-sm">
+                                <span class="text-slate-500">Ordenar por:</span>
+                                <select
+                                    class="bg-transparent border-none font-bold text-primary focus:ring-0 cursor-pointer">
+                                    <option>Más recientes</option>
+                                    <option>Más relevantes</option>
+                                </select>
+                            </div>
+                        </div>
+                        <!-- Comment Input -->
+                        <div class="flex gap-4 mb-10">
+                            <div class="size-10 rounded-full overflow-hidden flex-shrink-0">
+                                <img alt="User" class="w-full h-full object-cover"
+                                    data-alt="User avatar for comment input"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPtuCN-MsgfkJUBd0ea_7uQnPWm32mApioRElfGkHF1wK_6rJYk1qBR9JJOZQSTn7HTEZ8xGjEYioArXFVS4nKvyhJsmvFg9gq5ZL94nWTfJMsojrrxlfnUYM5s9BM_vsdk4hpXeqo1LuU3Ag4Yvszsc7sThjIx8Zgybefi-_0072KCCs2IBs7Xp94dAK5eoZ8eddSqHaXzy_yYY3TeDLjdiPxFw3PKlQQ2DN3H1WnzaLXKSTn6y8O8tRelDXrIQBQ_cdjYPh8JV8" />
+                            </div>
+                            <div class="flex-1">
+                                <textarea
+                                    class="w-full rounded-xl border-slate-200 dark:border-slate-700 dark:bg-slate-800 focus:ring-primary focus:border-primary p-4"
+                                    placeholder="Escribe tu opinión sobre esta noticia..." rows="3"></textarea>
+                                <div class="flex justify-end mt-3">
+                                    <button
+                                        class="bg-primary text-white px-6 py-2 rounded-lg font-bold hover:bg-primary/90 transition-colors">Publicar</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Comment List -->
+                        <div class="space-y-8">
+                            <div class="flex gap-4">
+                                <div class="size-10 rounded-full overflow-hidden flex-shrink-0">
+                                    <img alt="User" class="w-full h-full object-cover"
+                                        data-alt="User avatar for community comment"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtv_8rx0j-ZYB8etVqL1Szb-pxRAu2hnuSIzpqWe5AXTspVe2OYKO0yHr5Z5GudI7rm9fCqrkfZRknEXqac_o4MGfXN3D_CvDoQtadHmT_SpnxkP_hMl9t23JKoS4C92L8q-g8vYk54hEeJfjb79mnfb-POCZXqypX4fKLpScboVhkeI3_ZNw4IUIlHCbWMyQqBbN8bs3R9-mwcITyaEKdXvG57_Lx625s8YIYPcfZSgwFezTjI_1t8SISMr2nABV-PkHQNBls8GM" />
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-2 mb-1">
+                                        <h4 class="font-bold text-slate-900 dark:text-slate-100">Juan Pérez</h4>
+                                        <span class="text-xs text-slate-500">• hace 2 horas</span>
+                                    </div>
+                                    <p class="text-slate-700 dark:text-slate-300 mb-2">Excelente noticia para nuestro
+                                        país. Es vital que sigamos cuidando nuestros recursos naturales para que este
+                                        crecimiento sea duradero.</p>
+                                    <div class="flex items-center gap-4 text-sm font-bold text-slate-500">
+                                        <button class="flex items-center gap-1 hover:text-primary"><span
+                                                class="material-symbols-outlined text-sm">thumb_up</span> 12</button>
+                                        <button class="hover:text-primary">Responder</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- More comments would go here -->
+                        </div>
+                    </section>
+                </article>
+                <!-- Sidebar -->
+                <aside class="lg:col-span-4 space-y-10">
+                    <!-- Newsletter Card -->
+                    <div class="bg-primary rounded-2xl p-6 text-white shadow-xl">
+                        <span class="material-symbols-outlined text-4xl mb-4">mail</span>
+                        <h3 class="text-xl font-bold mb-2">Mantente informado</h3>
+                        <p class="text-primary-100 text-sm mb-6 opacity-90">Recibe lo mejor de Diario Quisqueya
+                            directamente en tu correo cada mañana.</p>
+                        <form class="space-y-3">
+                            <input
+                                class="w-full rounded-lg border-none text-slate-900 focus:ring-2 focus:ring-white/50 px-4 py-2.5"
+                                placeholder="Tu correo electrónico" type="email" />
+                            <button
+                                class="w-full bg-slate-900 text-white font-bold py-2.5 rounded-lg hover:bg-slate-800 transition-colors">Suscribirse
+                                gratis</button>
+                        </form>
+                    </div>
+                    <!-- Related News -->
+                    <section>
+                        <h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+                            <span class="w-2 h-6 bg-primary rounded-full"></span>
+                            Noticias Relacionadas
+                        </h3>
+                        <div class="space-y-6">
+                            <a class="group flex gap-4" href="#">
+                                <div class="size-20 rounded-lg overflow-hidden flex-shrink-0">
+                                    <img alt="Hotel construction"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                                        data-alt="Hotel construction site in Miches"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAblL4iNCysuuY4RSHYXk74fFWDiHPwoSUwXBDCTIAZ7W-02yyOTrQAfiPyOC1NlOpMRhxzAYv4HSo10dqBDm4it-VxNwoQ_yKLxSZodj14eRBuvIOwFulJH6pCVwPtEG-0L_iwIYkjOipxcgW815zNOl1_iYXYhmpY9chUa6WP9ZhUcgpvxkGFAyO14KCQp8M7VhfApg75HYSaQ50727OW-9VCIjAvNMIAvxyEeTcJkT14kcDuQN__YKtsGbw3cJp9UvJWcjyihyA" />
+                                </div>
+                                <div>
+                                    <h4
+                                        class="text-sm font-bold leading-snug group-hover:text-primary transition-colors">
+                                        Miches: El nuevo polo turístico que atrae inversión millonaria</h4>
+                                    <p class="text-xs text-slate-500 mt-1">Haces 5 horas</p>
+                                </div>
+                            </a>
+                            <a class="group flex gap-4" href="#">
+                                <div class="size-20 rounded-lg overflow-hidden flex-shrink-0">
+                                    <img alt="Airport"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                                        data-alt="Aeropuerto Internacional Las Americas aerial view"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDqrgmzRWqT2FdEUXFTMmSujn_Qvl0ymYPPFlCK5_JraK9grHtuIixNL5HbTPXZk1OPOwFY7GEpzOJn4eOWyN7K9rOAxTZ7HvRbgBMoMm1ymQLuK6mVripBa1rfU9EcNdM6_Pag0AMBn2NSHumJRyiAGHmizwW4_ot3UVYHQqN9Fr-KPaUW3OxIj2PvaGtpFOItM8YZFGqavdUO_3bAGgcWcfL-0FIhi9eVAkOe77t-7hn431Ohj_WrUJH7PUA6TOaZrC45ua7CSw" />
+                                </div>
+                                <div>
+                                    <h4
+                                        class="text-sm font-bold leading-snug group-hover:text-primary transition-colors">
+                                        Aumenta tráfico aéreo en AILA por temporada alta</h4>
+                                    <p class="text-xs text-slate-500 mt-1">Ayer</p>
+                                </div>
+                            </a>
+                            <a class="group flex gap-4" href="#">
+                                <div class="size-20 rounded-lg overflow-hidden flex-shrink-0">
+                                    <img alt="Eco Tourism"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                                        data-alt="Ecotourism landscape in the Dominican mountains"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCENMLvZBF5019xgu-nxhfMbLGov5UYgpof-Gfmak1ohRzso4UvMUV__FQvY1wk_JXu7ayASacwXwzYJtnhEWwdyxwRlbNcziBJFFLAMz_DyTt_b50bci5AS4ubPjCt3CBGIr29K3h97j9xYZDGcZyzTAnn7LxAkMJ_gnkc80xWSlGocALelUMXGXhbdoSoLZ_ljPhxH0fmvAESUWuzDg5HDalf6oGwz0FPpcHXxu7Iw-wg7IJJk06ho9Ui4TgNNat9Ll-mWmIWD7s" />
+                                </div>
+                                <div>
+                                    <h4
+                                        class="text-sm font-bold leading-snug group-hover:text-primary transition-colors">
+                                        Turismo de montaña crece un 20% en Jarabacoa</h4>
+                                    <p class="text-xs text-slate-500 mt-1">22 Mayo, 2024</p>
+                                </div>
+                            </a>
+                        </div>
+                    </section>
+                    <!-- Advertisement Section -->
+                    <div
+                        class="bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-4 flex flex-col items-center justify-center min-h-[300px]">
+                        <span
+                            class="text-[10px] uppercase font-bold text-slate-400 tracking-widest mb-4">Publicidad</span>
+                        <div class="text-center">
+                            <p class="text-slate-400 text-sm">Espacio disponible para anunciantes locales.</p>
+                            <a class="text-primary text-xs font-bold mt-2 inline-block underline"
+                                href="#">Contáctanos</a>
+                        </div>
+                    </div>
+                    <!-- Editor's Choice -->
+                    <section
+                        class="bg-white dark:bg-slate-900 rounded-xl p-6 border border-slate-200 dark:border-slate-800">
+                        <h3 class="text-lg font-bold mb-6">Selección del Editor</h3>
+                        <div class="space-y-4">
+                            <div class="border-b border-slate-100 dark:border-slate-800 pb-4 last:border-0 last:pb-0">
+                                <span class="text-primary text-[10px] font-bold uppercase">Cultura</span>
+                                <a class="block text-sm font-bold mt-1 hover:text-primary transition-colors"
+                                    href="#">Resurgimiento del Carnaval en Santiago: Una tradición viva</a>
+                            </div>
+                            <div class="border-b border-slate-100 dark:border-slate-800 pb-4 last:border-0 last:pb-0">
+                                <span class="text-primary text-[10px] font-bold uppercase">Deportes</span>
+                                <a class="block text-sm font-bold mt-1 hover:text-primary transition-colors"
+                                    href="#">Nuestros atletas rumbos a los Juegos Olímpicos</a>
+                            </div>
+                        </div>
+                    </section>
+                </aside>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer class="bg-slate-900 text-white mt-20 pt-16 pb-8 px-4 lg:px-10">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-white/10 pb-12 mb-8">
+                <div class="md:col-span-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <span class="material-symbols-outlined text-3xl text-primary">newspaper</span>
+                        <h2 class="text-xl font-bold">Diario Quisqueya</h2>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">Información veraz y oportuna para el pueblo
+                        dominicano. Comprometidos con la verdad y la cultura nacional.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Secciones</h4>
+                    <ul class="space-y-3 text-slate-400 text-sm">
+                        <li><a class="hover:text-white transition-colors" href="#">Últimas Noticias</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Economía</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Política</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Mundo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Comunidad</h4>
+                    <ul class="space-y-3 text-slate-400 text-sm">
+                        <li><a class="hover:text-white transition-colors" href="#">Opinión</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Cartas al Editor</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Eventos</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Multimedia</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Síguenos</h4>
+                    <div class="flex gap-4">
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-xl">social_leaderboard</span>
+                        </a>
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-xl">share</span>
+                        </a>
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-xl">camera</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="max-w-7xl mx-auto flex flex-col md:row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>© 2024 Diario Quisqueya. Todos los derechos reservados.</p>
+                <div class="flex gap-6">
+                    <a class="hover:text-white" href="#">Términos de Uso</a>
+                    <a class="hover:text-white" href="#">Política de Privacidad</a>
+                    <a class="hover:text-white" href="#">Cookies</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
